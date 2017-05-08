@@ -1,3 +1,6 @@
+# Prerequisites
+In order to use test cases, you should understand the [[Test Case Format|Test-Case-Format]].
+
 It is important to have the latest version of the test cases on your local machine.
 
 + [Clone this repository](https://help.github.com/articles/cloning-a-repository/).
